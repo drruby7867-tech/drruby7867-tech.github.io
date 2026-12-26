@@ -1,62 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WE HEAL | Women's Wellness</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="WE HEAL — Women's Wellness & Weight Management with Dr. Ruby Khan. Online support and classes.">
+<title>WE HEAL | Dr. Ruby Khan</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #fff8f5;
-  color: #333;
-  text-align: center;
-}
-header {
-  background: #8e3b62;
-  color: white;
-  padding: 35px 15px;
-}
-h1 { font-size: 35px; }
-section { padding: 30px 15px; }
-.card {
-  background: white;
-  padding: 20px;
-  margin: 15px auto;
-  max-width: 500px;
-  border-radius: 15px;
-  box-shadow: 0 2px 10px #ddd;
-}
-footer {
-  background: #8e3b62;
-  color: white;
-  padding: 20px;
-}
+:root{--green:#214b3b;--deep:#16382d;--sage:#e7eee6;--cream:#faf8f1;--ink:#25342d;--muted:#68756c;--gold:#aa8658}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Arial,sans-serif}a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top{background:var(--deep);color:#fff;text-align:center;padding:8px;font-size:11px;letter-spacing:2px}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:bold 23px Georgia;color:var(--green);letter-spacing:3px}.brand small{display:block;font:9px Arial;letter-spacing:2px}
+.links{display:flex;gap:22px;font-size:13px}.btn{display:inline-block;background:var(--green);color:white;padding:13px 19px;border:1px solid var(--green);font-size:12px;letter-spacing:1px;cursor:pointer}.outline{background:transparent;color:var(--green)}.lang{border:0;background:none;color:var(--green);cursor:pointer;padding:10px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:45px 0 80px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);font-weight:bold}.hero h1{font:normal clamp(46px,6vw,76px)/1.05 Georgia;color:var(--green);margin:20px 0}.hero h1 em{color:var(--gold)}p{color:var(--muted)}.hero p{max-width:490px;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.visual{min-height:490px;border-radius:48% 48% 3px 3px;background:linear-gradient(145deg,#dce8dc,#a8bca9);display:flex;align-items:end;padding:25px;color:var(--green);font:italic 23px Georgia}
+.section{padding:78px 0}.soft{background:var(--sage)}.center{text-align:center;max-width:680px;margin:0 auto 38px}.center h2,.split h2{font:normal clamp(34px,4vw,48px)/1.1 Georgia;color:var(--green);margin:12px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #e1e8df;padding:28px;min-height:220px}.card b{color:var(--gold);font:italic 20px Georgia}.card h3{font:normal 25px Georgia;color:var(--green)}.card p{font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.photo{height:400px;background:linear-gradient(145deg,#dce8dc,#9eb49f);display:grid;place-items:center;color:var(--green);font:italic 25px Georgia;text-align:center;padding:30px}.ticks{padding-left:20px;color:var(--muted)}.ticks li{padding:7px}
+.founder{background:var(--green);color:#fff}.founder h2{color:#fff}.founder p{color:#d7e1d8}.founder .photo{background:linear-gradient(145deg,#cbd8c9,#879d8a)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.step{border-top:1px solid #b8c9ba;padding-top:18px}.step b{color:var(--gold)}.step h3{font:normal 23px Georgia;color:var(--green)}
+.contact{background:var(--deep);color:white}.contact h2{color:white}.contact p{color:#cbd7cc}.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}
+.form{background:#fff;color:var(--ink);padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:13px}.form label{display:block;font-size:12px;color:var(--muted)}.form input,.form select,.form textarea{width:100%;padding:12px;border:1px solid #dce4dc;margin-top:5px;font:inherit}.form .full{grid-column:1/-1}.form button{cursor:pointer}.note{font-size:11px;color:#7d897f}
+.quicklinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.quicklinks a{border:1px solid #91aa96;padding:9px 12px;font-size:12px;color:#fff}
+.footer{background:#102b22;color:#dce6dc;padding:25px 0;font-size:12px}.footerrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none}.hero,.split,.contactgrid{grid-template-columns:1fr;gap:28px}.visual{min-height:310px;order:-1}.cards,.steps{grid-template-columns:1fr}.section{padding:55px 0}.form{grid-template-columns:1fr}.form .full{grid-column:auto}}
 </style>
 </head>
 <body>
-<header>
-<h1>WE HEAL</h1>
-<p>Women's Wellness & Weight Management</p>
+<div class="top" data-en="WOMEN'S WELLNESS • WEIGHT MANAGEMENT • ONLINE SUPPORT" data-hi="महिला स्वास्थ्य • वज़न प्रबंधन • ऑनलाइन सहयोग">WOMEN'S WELLNESS • WEIGHT MANAGEMENT • ONLINE SUPPORT</div>
+<header class="wrap nav">
+<a class="brand" href="#home">WE HEAL<small>WOMEN'S WELLNESS</small></a>
+<nav class="links"><a href="#programmes" data-en="Programmes" data-hi="प्रोग्राम">Programmes</a><a href="#classes" data-en="Online classes" data-hi="ऑनलाइन क्लास">Online classes</a><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></nav>
+<div><button class="lang" id="lang">हिंदी</button><a class="btn" href="#booking" data-en="BOOK NOW" data-hi="बुक करें">BOOK NOW</a></div>
 </header>
-<section>
-<h2>Welcome to WE HEAL</h2>
-<p>Your journey towards better health starts here.</p>
-<div class="card">
-<h2>PCOD & PCOS Support</h2>
-<p>Learn about lifestyle, nutrition and healthy habits.</p>
-</div>
-<div class="card">
-<h2>Weight Management</h2>
-<p>Build healthy habits for a healthier lifestyle.</p>
-</div>
-<div class="card">
-<h2>Women's Wellness</h2>
-<p>Education and guidance for women's health.</p>
-</div>
-</section>
-<footer>
-<p>WE HEAL ©️ 2026</p>
-</footer>
+<main>
+<section class="wrap hero" id="home"><div><div class="eyebrow" data-en="A MORE CONSIDERED WAY TO FEEL WELL" data-hi="बेहतर महसूस करने की संतुलित राह">A MORE CONSIDERED WAY TO FEEL WELL</div>
+<h1 data-en="Your health.<br><em>Your pace.</em><br>Your life." data-hi="आपकी सेहत।<br><em>आपकी रफ़्तार।</em><br>आपकी ज़िंदगी।">Your health.<br><em>Your pace.</em><br>Your life.</h1>
+<p data-en="Personalised women's wellness and sustainable weight-management support with Dr. Ruby Khan — online, practical and designed around real life." data-hi="डॉ. रूबी खान के साथ महिलाओं के स्वास्थ्य और टिकाऊ वज़न प्रबंधन के लिए व्यक्तिगत सहयोग — ऑनलाइन और आपकी रोज़मर्रा की ज़िंदगी के अनुसार।">Personalised women's wellness and sustainable weight-management support with Dr. Ruby Khan — online, practical and designed around real life.</p>
+<div class="actions"><a class="btn" href="#booking" data-en="BOOK A CONSULTATION ↗" data-hi="परामर्श बुक करें ↗">BOOK A CONSULTATION ↗</a><a class="btn outline" href="#programmes" data-en="EXPLORE PROGRAMMES" data-hi="प्रोग्राम देखें">EXPLORE PROGRAMMES</a></div></div>
+<div class="visual">A calmer, healthier<br>you begins with care.</div></section>
+
+<section class="section soft" id="programmes"><div class="wrap"><div class="center"><div class="eyebrow" data-en="HOW WE CAN SUPPORT YOU" data-hi="हम आपका कैसे सहयोग कर सकते हैं">HOW WE CAN SUPPORT YOU</div><h2 data-en="Wellness that works with your life." data-hi="आपकी ज़िंदगी के साथ चलने वाला स्वास्थ्य सहयोग।">Wellness that works with your life.</h2><p data-en="Thoughtful support, practical guidance and small steps that add up over time." data-hi="संवेदनशील सहयोग, व्यावहारिक मार्गदर्शन और छोटे कदम जो समय के साथ बड़ा बदलाव लाते हैं।">Thoughtful support, practical guidance and small steps that add up over time.</p></div>
+<div class="cards"><article class="card"><b>01</b><h3 data-en="Weight Management" data-hi="वज़न प्रबंधन">Weight Management</h3><p data-en="Build sustainable routines around food, movement and everyday habits, with guidance shaped around your goals." data-hi="अपने लक्ष्यों के अनुसार खानपान, गतिविधि और रोज़मर्रा की आदतों में टिकाऊ बदलाव लाएं।">Build sustainable routines around food, movement and everyday habits, with guidance shaped around your goals.</p></article>
+<article class="card"><b>02</b><h3 data-en="Women's Wellness" data-hi="महिला स्वास्थ्य">Women's Wellness</h3><p data-en="A supportive space to discuss women's health goals and explore appropriate next steps." data-hi="महिलाओं के स्वास्थ्य लक्ष्यों पर चर्चा और उपयुक्त अगले कदम तय करने के लिए सहयोगी स्थान।">A supportive space to discuss women's health goals and explore appropriate next steps.</p></article>
+<article class="card"><b>03</b><h3 data-en="Personal Guidance" data-hi="व्यक्तिगत मार्गदर्शन">Personal Guidance</h3><p data-en="Online check-ins and guidance for women who prefer support from home." data-hi="घर से सहयोग चाहने वाली महिलाओं के लिए ऑनलाइन मार्गदर्शन और नियमित बातचीत।">Online check-ins and guidance for women who prefer support from home.</p></article></div></div></section>
+
+<section class="section" id="classes"><div class="wrap split"><div><div class="eyebrow" data-en="LEARN AND GROW FROM HOME" data-hi="घर से सीखें और आगे बढ़ें">LEARN AND GROW FROM HOME</div><h2 data-en="Online classes with WE HEAL." data-hi="WE HEAL के साथ ऑनलाइन क्लास।">Online classes with WE HEAL.</h2><p data-en="Join guided online sessions and learn practical ways to build healthier everyday habits. Class schedules and joining details will be shared after booking." data-hi="निर्देशित ऑनलाइन सत्रों से जुड़ें और स्वस्थ रोज़मर्रा की आदतें बनाना सीखें। क्लास का समय और जुड़ने की जानकारी बुकिंग के बाद साझा की जाएगी।">Join guided online sessions and learn practical ways to build healthier everyday habits. Class schedules and joining details will be shared after booking.</p><ul class="ticks"><li data-en="Online sessions" data-hi="ऑनलाइन सत्र">Online sessions</li><li data-en="Guided learning and group support" data-hi="मार्गदर्शन और समूह सहयोग">Guided learning and group support</li><li data-en="Diet and habit education" data-hi="आहार और आदतों की जानकारी">Diet and habit education</li></ul><a class="btn" href="#booking" data-en="ASK ABOUT CLASSES ↗" data-hi="क्लास के बारे में पूछें ↗">ASK ABOUT CLASSES ↗</a></div><div class="photo">Small steps.<br>Shared support.<br>Lasting habits.</div></div></section>
+
+<section class="section soft"><div class="wrap split"><div class="photo">Practical guidance<br>for everyday life.</div><div><div class="eyebrow" data-en="RESOURCES & GUIDANCE" data-hi="जानकारी और मार्गदर्शन">RESOURCES & GUIDANCE</div><h2 data-en="Diet guidance, made practical." data-hi="आहार मार्गदर्शन, आसान तरीके से।">Diet guidance, made practical.</h2><p data-en="WE HEAL can share educational diet guidance and habit resources with participants. Individual plans should be discussed during consultation and tailored to personal needs." data-hi="WE HEAL प्रतिभागियों के साथ आहार संबंधी शैक्षिक जानकारी और आदतों से जुड़े संसाधन साझा कर सकता है। व्यक्तिगत योजना परामर्श के दौरान ज़रूरत के अनुसार तय की जाएगी।">WE HEAL can share educational diet guidance and habit resources with participants. Individual plans should be discussed during consultation and tailored to personal needs.</p><p data-en="A private WhatsApp community link will be added here when your group is ready." data-hi="आपका WhatsApp ग्रुप तैयार होने पर उसका निजी लिंक यहां जोड़ा जाएगा।">A private WhatsApp community link will be added here when your group is ready.</p><a class="btn" href="#booking" data-en="ENQUIRE ABOUT RESOURCES" data-hi="जानकारी के लिए संपर्क करें">ENQUIRE ABOUT RESOURCES</a></div></div></section>
+
+<section class="section founder" id="about"><div class="wrap split"><div class="photo">Founder portrait<br><small style="font:12px Arial">Add your approved photo here</small></div><div><div class="eyebrow" data-en="YOUR WELLNESS GUIDE" data-hi="आपकी स्वास्थ्य मार्गदर्शक">YOUR WELLNESS GUIDE</div><h2>Dr. Ruby Khan</h2><p data-en="WE HEAL is built around a simple belief: women deserve wellness guidance that is thoughtful, practical and respectful. Dr. Ruby Khan brings a BUMS background and more than five years of experience to the vision for a supportive women's wellness space." data-hi="WE HEAL एक सरल विश्वास पर आधारित है: महिलाओं को संवेदनशील, व्यावहारिक और सम्मानजनक स्वास्थ्य मार्गदर्शन मिलना चाहिए। डॉ. रूबी खान इस पहल में BUMS की शैक्षणिक पृष्ठभूमि और पाँच वर्षों से अधिक के अनुभव के साथ योगदान देती हैं।">WE HEAL is built around a simple belief: women deserve wellness guidance that is thoughtful, practical and respectful. Dr. Ruby Khan brings a BUMS background and more than five years of experience to the vision for a supportive women's wellness space.</p><p data-en="Our aim is to make every woman feel heard, supported and better equipped to take her next step." data-hi="हमारा उद्देश्य है कि हर महिला को लगे कि उसकी बात सुनी जा रही है और उसे सहयोग मिल रहा है।">Our aim is to make every woman feel heard, supported and better equipped to take her next step.</p><a class="btn" href="#booking" data-en="BOOK WITH DR. RUBY ↗" data-hi="डॉ. रूबी के साथ बुक करें ↗">BOOK WITH DR. RUBY ↗</a></div></div></section>
+
+<section class="section" id="booking"><div class="wrap"><div class="center"><div class="eyebrow" data-en="BOOKING & ENQUIRIES" data-hi="बुकिंग और पूछताछ">BOOKING & ENQUIRIES</div><h2 data-en="Let's plan your next step." data-hi="आपका अगला कदम तय करें।">Let's plan your next step.</h2><p data-en="Fill in the form. You can send your request by WhatsApp or email." data-hi="फॉर्म भरें। आप अपनी रिक्वेस्ट WhatsApp या ईमेल से भेज सकती हैं।">Fill in the form. You can send your request by WhatsApp or email.</p></div>
+<div class="contactgrid"><div><h3 style="font:28px Georgia;color:var(--green)">Dr. Ruby Khan</h3><p>WE HEAL – Women's Wellness & Weight Management</p><p>📞 <a href="tel:+919151322201" style="color:var(--green);font-weight:bold">+91 91513 22201</a></p><p>✉️ <a href="mailto:dr.rubykhan7890@gmail.com" style="color:var(--green)">dr.rubykhan7890@gmail.com</a></p><p>🌐 Online classes and consultations</p><div class="quicklinks"><a style="background:var(--green)" href="https://wa.me/919151322201" target="_blank" rel="noopener">WhatsApp Dr. Ruby</a><a style="background:var(--green)" href="mailto:dr.rubykhan7890@gmail.com">Email WE HEAL</a></div><p class="note">WhatsApp group invitation will be added here later.</p></div>
+<form class="form" id="bookingForm"><div><label>Your name / आपका नाम<input name="name" required placeholder="Enter your name"></label></div><div><label>Mobile number / मोबाइल नंबर<input name="phone" type="tel" required placeholder="+91"></label></div><div><label>Interested in / किसमें रुचि है<select name="service"><option>Weight management</option><option>Women's wellness</option><option>Online classes</option><option>Diet guidance</option><option>General enquiry</option></select></label></div><div><label>Preferred time / पसंदीदा समय<input name="time" placeholder="e.g. Morning / Evening"></label></div><div class="full"><label>Message / संदेश<textarea name="message" rows="3" placeholder="Tell us briefly what you need"></textarea></label></div><button class="btn full" type="submit">SEND BOOKING REQUEST ON WHATSAPP ↗</button><a class="btn outline full" id="emailBooking" href="mailto:dr.rubykhan7890@gmail.com?subject=WE%20HEAL%20Booking%20Request">SEND BY EMAIL ↗</a><div class="note full">Submitting opens WhatsApp with your details for you to review and send. Your message is not sent automatically.</div></form></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footerrow"><span>© <span id="year"></span> WE HEAL. All rights reserved.</span><span>Dr. Ruby Khan • Women's Wellness & Weight Management</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+const BUSINESS={name:"Dr. Ruby Khan",phone:"919151322201",email:"dr.rubykhan7890@gmail.com"};
+let language="en";
+document.getElementById("lang").addEventListener("click",()=>{language=language==="en"?"hi":"en";document.documentElement.lang=language;document.querySelectorAll("[data-en]").forEach(e=>e.innerHTML=e.dataset[language]);document.getElementById("lang").textContent=language==="en"?"हिंदी":"English"});
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("bookingForm").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);const msg=["WE HEAL booking request","Name: "+d.get("name"),"Phone: "+d.get("phone"),"Interested in: "+d.get("service"),"Preferred time: "+d.get("time"),"Message: "+d.get("message")].join("\n");window.open("https://wa.me/"+BUSINESS.phone+"?text="+encodeURIComponent(msg),"_blank","noopener")});
+document.getElementById("emailBooking").addEventListener("click",e=>{const f=new FormData(document.getElementById("bookingForm"));if(f.get("name")||f.get("phone")){e.preventDefault();const body=["Name: "+f.get("name"),"Phone: "+f.get("phone"),"Interested in: "+f.get("service"),"Preferred time: "+f.get("time"),"Message: "+f.get("message")].join("\n");location.href="mailto:"+BUSINESS.email+"?subject=WE%20HEAL%20Booking%20Request&body="+encodeURIComponent(body)}});
+</script>
 </body>
 </html>
