@@ -3,182 +3,238 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WE_HEAL | Dr. Ruby Khan</title>
+<title>WE_HEAL | Women's Wellness</title>
+<meta name="description" content="Women's Wellness, Weight Management and Postpartum Care by Dr. Ruby Khan.">
 <style>
+:root{--green:#173d32;--light:#f6f5ef;--gold:#c6a66b;--muted:#68766e}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#18382d;background:#f6faf5;line-height:1.6}
-header{background:#173d30;color:white;padding:18px;text-align:center}
-header h1{margin:0;font-size:27px;letter-spacing:2px}
-header p{margin:3px}
-nav{background:#e6f0e8;padding:12px;text-align:center}
-nav a{color:#173d30;text-decoration:none;margin:0 10px;font-weight:bold}
-section{padding:35px 20px;max-width:900px;margin:auto}
-.hero{text-align:center}
-.hero h2{font-size:32px;color:#214b3b}
-.photo{width:190px;height:220px;object-fit:cover;border-radius:18px;border:4px solid white;box-shadow:0 4px 15px #bbb}
-.btn{display:inline-block;background:#176b48;color:white;padding:13px 22px;border:0;border-radius:7px;text-decoration:none;font-weight:bold;cursor:pointer}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
-.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 12px #ddd}
-form{background:white;padding:22px;border-radius:12px;box-shadow:0 2px 12px #ddd}
-input,select,textarea{width:100%;padding:13px;margin:8px 0 16px;border:1px solid #ccc;border-radius:6px;font-size:16px}
-label{font-weight:bold}
-footer{background:#173d30;color:white;text-align:center;padding:22px}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#26352d;background:var(--light);line-height:1.6}
+header{background:var(--green);color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
+.logo{font-size:25px;font-weight:bold;letter-spacing:3px}
+.logo span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:20px}
+nav a{color:white;text-decoration:none;font-size:14px}
+.lang{background:transparent;color:white;border:1px solid var(--gold);border-radius:20px;padding:8px 14px;cursor:pointer}
+.hero{padding:70px 8%;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:linear-gradient(120deg,#f7f5ef,#e9eee6)}
+.eyebrow{font-size:12px;letter-spacing:3px;color:#997b47;font-weight:bold;text-transform:uppercase}
+h1{font:normal clamp(40px,6vw,65px)/1.15 Georgia,serif;color:var(--green);margin:18px 0}
+.hero p{color:var(--muted);font-size:17px}
+.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;border:0;padding:14px 23px;margin-top:18px;cursor:pointer;border-radius:3px}
+.photo{height:420px;display:flex;justify-content:center;align-items:center}
+.photo img{width:100%;max-width:370px;height:420px;object-fit:cover;object-position:top;border-radius:190px 190px 5px 5px;border:6px solid white}
+section{padding:70px 8%}
+.heading{text-align:center;max-width:700px;margin:0 auto 38px}
+h2{font:normal 38px Georgia,serif;color:var(--green)}
+.heading p,.about p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.card{background:white;padding:25px 20px;border:1px solid #e9e5da}
+.card span{color:var(--gold)}
+.card h3{font:normal 22px Georgia,serif;color:var(--green)}
+.card p{font-size:14px;color:var(--muted)}
+.about{background:#e9eee6;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-box{background:white;padding:32px;border-left:4px solid var(--gold)}
+.promise{background:var(--green);color:white;text-align:center}
+.promise h2{color:white}
+.promise p{color:#e0e8e1}
+.contact{background:#f0f0e9}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.contact-info p{color:var(--muted)}
+form{background:white;padding:28px}
+label{display:block;color:var(--green);font-size:13px;font-weight:bold;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8ddd7;font:inherit;font-size:14px}
+textarea{min-height:85px}
+.consent{display:flex;gap:9px;align-items:flex-start;margin:15px 0;color:var(--muted);font-size:12px}
+.consent input{width:auto;margin-top:4px}
+form button{width:100%}
+#status{font-size:13px;color:var(--green);margin-top:12px}
+footer{background:#102b23;color:white;text-align:center;padding:25px;font-size:13px}
+@media(max-width:800px){
+ nav a{display:none}
+ .hero,.about,.contact-grid{grid-template-columns:1fr}
+ .hero{text-align:center;padding:48px 6%}
+ .photo{height:340px}
+ .photo img{height:340px}
+ .cards{grid-template-columns:1fr 1fr}
+ section{padding:50px 6%}
+}
+@media(max-width:450px){.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header>
-<h1>WE_HEAL</h1>
-<p>Women's Wellness • Weight Management</p>
-<p>Dr. Ruby Khan</p>
+ <div class="logo">WE<span>_</span>HEAL</div>
+ <nav>
+  <a href="#home" data-en="Home" data-hi="होम">Home</a>
+  <a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+  <a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a>
+  <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+  <button class="lang" id="langBtn">हिंदी</button>
+ </nav>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#programmes">Programmes</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
-
 <section class="hero" id="home">
-<h2>Your Health. Your Confidence. Your Journey.</h2>
-<p>Personalised women's wellness and weight management guidance.</p>
-<img class="photo" src="ruby-khan.jpg" alt="Dr. Ruby Khan">
-<h3>Welcome to WE_HEAL</h3>
-<p>Take the first step towards a healthier you.</p>
-<a class="btn" href="#contact">Book Your Consultation</a>
-</section>
-
-<section id="programmes">
-<h2>Our Programmes</h2>
-<div class="cards">
-<div class="card">
-<h3>Weight Management</h3>
-<p>Personalised healthy weight management guidance.</p>
-</div>
-<div class="card">
-<h3>Women's Wellness</h3>
-<p>Wellness support for different stages of women's lives.</p>
-</div>
-<div class="card">
-<h3>Postpartum Wellness</h3>
-<p>Support for mothers after childbirth.</p>
-</div>
-<div class="card">
-<h3>Lifestyle Guidance</h3>
-<p>Healthy habits, nutrition and lifestyle support.</p>
-</div>
-</div>
+ <div>
+  <div class="eyebrow" data-en="Women's Wellness & Holistic Care" data-hi="महिला स्वास्थ्य और संपूर्ण देखभाल">Women's Wellness & Holistic Care</div>
+  <h1 data-en="Your Well-being.<br>Our Commitment." data-hi="आपका स्वास्थ्य।<br>हमारी प्रतिबद्धता।">Your Well-being.<br>Our Commitment.</h1>
+  <p data-en="Thoughtful wellness guidance for every stage of a woman's life. Build healthier habits and feel your best with personalised support." data-hi="महिला जीवन के हर चरण के लिए व्यक्तिगत वेलनेस मार्गदर्शन। बेहतर आदतें बनाएँ और स्वस्थ महसूस करें।">Thoughtful wellness guidance for every stage of a woman's life. Build healthier habits and feel your best with personalised support.</p>
+  <a class="btn" href="#contact" data-en="Book a Consultation" data-hi="कंसल्टेशन बुक करें">Book a Consultation</a>
+ </div>
+ <div class="photo">
+  <img src="ruby-khan.jpg" alt="Dr. Ruby Khan" onerror="this.style.display='none'">
+ </div>
 </section>
 
 <section id="about">
-<h2>Meet Dr. Ruby Khan</h2>
-<p>Welcome to WE_HEAL. Our goal is to help women take informed steps towards better health, confidence and wellbeing through personalised wellness guidance.</p>
+ <div class="about">
+  <div class="about-box">
+   <div class="eyebrow" data-en="Meet Your Wellness Guide" data-hi="आपकी वेलनेस गाइड">Meet Your Wellness Guide</div>
+   <h2>Dr. Ruby Khan</h2>
+   <p><strong>BUMS</strong></p>
+   <p data-en="Founder of WE_HEAL, a women-focused wellness initiative. Our approach combines practical lifestyle guidance, nutrition awareness and supportive wellness programmes." data-hi="WE_HEAL की संस्थापक, महिलाओं के स्वास्थ्य पर केंद्रित एक वेलनेस पहल। हमारा तरीका जीवनशैली मार्गदर्शन, पोषण जागरूकता और सहयोगी वेलनेस कार्यक्रमों को जोड़ता है।">Founder of WE_HEAL, a women-focused wellness initiative. Our approach combines practical lifestyle guidance, nutrition awareness and supportive wellness programmes.</p>
+  </div>
+  <div>
+   <div class="eyebrow" data-en="Our Philosophy" data-hi="हमारा उद्देश्य">Our Philosophy</div>
+   <h2 data-en="Care That Understands Women. Wellness That Empowers." data-hi="महिलाओं को समझने वाली देखभाल। सशक्त बनाने वाला स्वास्थ्य।">Care That Understands Women. Wellness That Empowers.</h2>
+   <p data-en="Every woman deserves to feel heard, supported and empowered. We focus on individual needs and sustainable healthy habits." data-hi="हर महिला को सुना जाना, सहयोग मिलना और आत्मविश्वास महसूस करना चाहिए। हम व्यक्तिगत जरूरतों और टिकाऊ स्वस्थ आदतों पर ध्यान देते हैं।">Every woman deserves to feel heard, supported and empowered. We focus on individual needs and sustainable healthy habits.</p>
+  </div>
+ </div>
 </section>
 
-<section id="contact">
-<h2>Start Your Wellness Journey</h2>
-<p>Fill in the form. Your enquiry will be added to our Google Sheet and WhatsApp will open with your enquiry message.</p>
+<section id="services">
+ <div class="heading">
+  <div class="eyebrow" data-en="What We Offer" data-hi="हमारी सेवाएँ">What We Offer</div>
+  <h2 data-en="Wellness Designed Around Women" data-hi="महिलाओं के लिए विशेष वेलनेस">Wellness Designed Around Women</h2>
+  <p data-en="Supportive programmes for healthier routines and informed lifestyle choices." data-hi="स्वस्थ दिनचर्या और बेहतर जीवनशैली के लिए सहयोगी कार्यक्रम।">Supportive programmes for healthier routines and informed lifestyle choices.</p>
+ </div>
+ <div class="cards">
+  <div class="card"><span>01</span><h3 data-en="Women's Wellness" data-hi="महिला स्वास्थ्य">Women's Wellness</h3><p data-en="Personalised guidance for women's health and wellbeing." data-hi="महिलाओं के स्वास्थ्य और वेलनेस के लिए व्यक्तिगत मार्गदर्शन।">Personalised guidance for women's health and wellbeing.</p></div>
+  <div class="card"><span>02</span><h3 data-en="Weight Management" data-hi="वजन प्रबंधन">Weight Management</h3><p data-en="Sustainable lifestyle and nutrition support for healthy weight goals." data-hi="स्वस्थ वजन के लिए टिकाऊ जीवनशैली और पोषण सहयोग।">Sustainable lifestyle and nutrition support for healthy weight goals.</p></div>
+  <div class="card"><span>03</span><h3 data-en="Postpartum Wellness" data-hi="प्रसव के बाद स्वास्थ्य">Postpartum Wellness</h3><p data-en="Supportive guidance for mothers after childbirth." data-hi="प्रसव के बाद माताओं के लिए सहयोगी मार्गदर्शन।">Supportive guidance for mothers after childbirth.</p></div>
+  <div class="card"><span>04</span><h3 data-en="Nutrition & Lifestyle" data-hi="पोषण और जीवनशैली">Nutrition & Lifestyle</h3><p data-en="Practical guidance for balanced routines and healthy habits." data-hi="संतुलित दिनचर्या और स्वस्थ आदतों के लिए व्यावहारिक मार्गदर्शन।">Practical guidance for balanced routines and healthy habits.</p></div>
+ </div>
+</section>
 
-<form id="leadForm">
-<label>Your Name</label>
-<input name="name" required placeholder="Enter your full name">
+<section class="promise">
+ <h2 data-en="Care That Understands Women." data-hi="महिलाओं को समझने वाली देखभाल।">Care That Understands Women.</h2>
+ <p data-en="Wellness That Empowers. A thoughtful journey towards a healthier, more confident you." data-hi="सशक्त बनाने वाला स्वास्थ्य। एक स्वस्थ और आत्मविश्वासी जीवन की ओर आपका सफर।">Wellness That Empowers. A thoughtful journey towards a healthier, more confident you.</p>
+</section>
 
-<label>Mobile / WhatsApp Number</label>
-<input name="phone" required type="tel" placeholder="Your mobile number">
+<section class="contact" id="contact">
+ <div class="contact-grid">
+  <div class="contact-info">
+   <div class="eyebrow" data-en="Let's Begin" data-hi="आइए शुरुआत करें">Let's Begin</div>
+   <h2 data-en="Take the First Step Towards Your Well-being." data-hi="अपने स्वास्थ्य की ओर पहला कदम बढ़ाएँ।">Take the First Step Towards Your Well-being.</h2>
+   <p data-en="Share your details and our team will get in touch." data-hi="अपनी जानकारी साझा करें, हमारी टीम आपसे संपर्क करेगी।">Share your details and our team will get in touch.</p>
+   <p><strong>Dr. Ruby Khan | BUMS</strong></p>
+   <p>WhatsApp: +91 9151322201</p>
+  </div>
 
-<label>City</label>
-<input name="city" placeholder="Enter your city">
+  <form id="leadForm">
+   <div class="eyebrow" data-en="Enquiry Form" data-hi="पूछताछ फॉर्म">Enquiry Form</div>
 
-<label>Interested In</label>
-<select name="interest" required>
-<option value="">Select programme</option>
-<option>Weight Management</option>
-<option>Women's Wellness</option>
-<option>Postpartum Wellness</option>
-<option>Lifestyle Guidance</option>
-</select>
+   <label data-en="Full Name" data-hi="पूरा नाम">Full Name</label>
+   <input name="name" required placeholder="Your name">
 
-<label>Preferred Consultation</label>
-<select name="format">
-<option>WhatsApp</option>
-<option>Phone Call</option>
-<option>Online</option>
-<option>In Person</option>
-</select>
+   <label data-en="Phone / WhatsApp" data-hi="फोन / व्हाट्सऐप">Phone / WhatsApp</label>
+   <input name="phone" type="tel" required placeholder="Your contact number">
 
-<label>Your Message</label>
-<textarea name="message" rows="3" placeholder="Tell us what support you need"></textarea>
+   <label data-en="City" data-hi="शहर">City</label>
+   <input name="city" required placeholder="Your city">
 
-<label>
-<input type="checkbox" name="consent" value="Yes" style="width:auto">
-I agree to be contacted about my enquiry.
-</label>
-<br><br>
-<button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button>
-</form>
-<p id="status"></p>
+   <label data-en="Interested In" data-hi="आपकी रुचि">Interested In</label>
+   <select name="interest" required>
+    <option value="">Select a service</option>
+    <option>Women's Wellness</option>
+    <option>Weight Management</option>
+    <option>Postpartum Wellness</option>
+    <option>Nutrition & Lifestyle</option>
+    <option>Other</option>
+   </select>
+
+   <label data-en="Preferred Consultation" data-hi="कंसल्टेशन का तरीका">Preferred Consultation</label>
+   <select name="format">
+    <option value="Online">Online</option>
+    <option value="In-person">In-person</option>
+    <option value="Not sure">Not sure</option>
+   </select>
+
+   <label data-en="Your Message" data-hi="आपका संदेश">Your Message</label>
+   <textarea name="message" placeholder="How can we help?"></textarea>
+
+   <div class="consent">
+    <input type="checkbox" name="consent" value="Yes" required>
+    <span data-en="I agree to be contacted regarding my enquiry." data-hi="मैं अपनी पूछताछ के संबंध में संपर्क प्राप्त करने के लिए सहमत हूँ।">I agree to be contacted regarding my enquiry.</span>
+   </div>
+
+   <button class="btn" type="submit" id="submitBtn" data-en="Submit Enquiry" data-hi="पूछताछ भेजें">Submit Enquiry</button>
+   <div id="status"></div>
+  </form>
+ </div>
 </section>
 
 <footer>
-<strong>WE_HEAL | Dr. Ruby Khan</strong>
-<p>Women's Wellness & Weight Management</p>
-<p>WhatsApp: +91 9151322201</p>
+ <strong>WE_HEAL</strong>
+ <p>Care That Understands Women. Wellness That Empowers.</p>
+ <p>©️ <span id="year"></span> WE_HEAL. All rights reserved.</p>
+ <p>Wellness guidance does not replace medical diagnosis or emergency care.</p>
 </footer>
 
 <script>
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbztLNPcTbxTJ0YpekRBb8t_mxH3QFwAVBPYjfbWGHdVdV9-JkV7L_XAm4ec90Ho0lMWCQ/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwRJv857cbaWDGIjyJ_2SJo1ojzJaWx6VCOEWcYbBWnTwNkD6ROA1lqGNHNMC3V3ZKt/exec";
+const WHATSAPP = "919151322201";
+let lang = "en";
 
-document.getElementById("leadForm").addEventListener("submit", function(e) {
-  e.preventDefault();
+document.getElementById("year").textContent = new Date().getFullYear();
 
-  const form = e.target;
-  const data = new FormData(form);
+document.getElementById("langBtn").addEventListener("click",function(){
+ lang = lang === "en" ? "hi" : "en";
+ document.documentElement.lang = lang;
+ document.querySelectorAll("[data-en][data-hi]").forEach(el=>{
+  el.innerHTML = el.getAttribute("data-" + lang);
+ });
+ this.textContent = lang === "en" ? "हिंदी" : "English";
+});
 
-  const name = data.get("name");
-  const phone = data.get("phone");
-  const city = data.get("city") || "";
-  const interest = data.get("interest");
-  const format = data.get("format") || "WhatsApp";
-  const message = data.get("message") || "";
-  const consent = data.get("consent") || "No";
+document.getElementById("leadForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const form = this;
+ if(!form.reportValidity()) return;
 
-  const params = new URLSearchParams();
-  params.append("name", name);
-  params.append("phone", phone);
-  params.append("city", city);
-  params.append("source", "Website");
-  params.append("interest", interest);
-  params.append("format", format);
-  params.append("consent", consent);
-  params.append("message", message);
+ const data = new FormData(form);
+ const params = new URLSearchParams();
+ ["name","phone","city","interest","format","consent","message"].forEach(k=>{
+  params.append(k,data.get(k)||"");
+ });
+ params.append("source","WE_HEAL Website");
 
-  const whatsappMessage =
-    "New WE_HEAL Website Enquiry%0A" +
-    "Name: " + encodeURIComponent(name) + "%0A" +
-    "Phone: " + encodeURIComponent(phone) + "%0A" +
-    "City: " + encodeURIComponent(city) + "%0A" +
-    "Interest: " + encodeURIComponent(interest) + "%0A" +
-    "Consultation: " + encodeURIComponent(format) + "%0A" +
-    "Message: " + encodeURIComponent(message);
+ const msg = "Hello WE_HEAL, I would like to enquire.\n"+
+ "Name: "+data.get("name")+"\n"+
+ "Phone: "+data.get("phone")+"\n"+
+ "City: "+data.get("city")+"\n"+
+ "Interest: "+data.get("interest")+"\n"+
+ "Format: "+data.get("format")+"\n"+
+ "Message: "+data.get("message");
 
-  const whatsappURL =
-    "https://wa.me/919151322201?text=" + whatsappMessage;
+ window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),"_blank");
 
-  window.open(whatsappURL, "_blank");
+ const status = document.getElementById("status");
+ const button = document.getElementById("submitBtn");
+ button.disabled = true;
+ status.textContent = "Submitting enquiry... Please also send the WhatsApp message.";
 
-  fetch(SCRIPT_URL, {
-    method: "POST",
-    mode: "no-cors",
-    body: params
-  });
-
-  document.getElementById("status").textContent =
-    "WhatsApp is opening. Please press Send there to submit your enquiry.";
-
+ fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",body:params})
+ .then(()=>{
+  status.textContent = "Thank you! Please send the WhatsApp message to complete your enquiry.";
   form.reset();
+  button.disabled = false;
+ })
+ .catch(()=>{
+  status.textContent = "Please complete your enquiry through WhatsApp.";
+  button.disabled = false;
+ });
 });
 </script>
-
 </body>
 </html>
