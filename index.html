@@ -61,7 +61,28 @@ let language="en";
 document.getElementById("lang").addEventListener("click",()=>{language=language==="en"?"hi":"en";document.documentElement.lang=language;document.querySelectorAll("[data-en]").forEach(e=>e.innerHTML=e.dataset[language]);document.getElementById("lang").textContent=language==="en"?"हिंदी":"English"});
 document.getElementById("year").textContent=new Date().getFullYear();
 document.getElementById("bookingForm").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);const msg=["WE HEAL booking request","Name: "+d.get("name"),"Phone: "+d.get("phone"),"Interested in: "+d.get("service"),"Preferred time: "+d.get("time"),"Message: "+d.get("message")].join("\n");window.open("https://wa.me/"+BUSINESS.phone+"?text="+encodeURIComponent(msg),"_blank","noopener")});
-document.getElementById("emailBooking").addEventListener("click",e=>{const f=new FormData(document.getElementById("bookingForm"));if(f.get("name")||f.get("phone")){e.preventDefault();const body=["Name: "+f.get("name"),"Phone: "+f.get("phone"),"Interested in: "+f.get("service"),"Preferred time: "+f.get("time"),"Message: "+f.get("message")].join("\n");location.href="mailto:"+BUSINESS.email+"?subject=WE%20HEAL%20Booking%20Request&body="+encodeURIComponent(body)}});
-</script>
-</body>
-</html>
+document.getElementById"emailBooking").addEventListener("click",e=>{const f=new FormData(document.getElementById("bookingForm"));if(f.get("name")||f.get("phone")){e.preventDefault();const body=["Name: "+f.get("name"),"Phone: "+f.get("phone"),"Interested in: "+f.get("service"),"Preferred time: "+f.get("time"),"Message: "+f.get("message")].join("\n");location.href="mailto:"+BUSINESS.email+"?subject=WE%20HEAL%20Booking%20Request&body="+encodeURIComponent(body)}});
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwRJv857cbaWDGIjyJ_2SJo1ojzJaWx6VCOEWcYbBWnTwNkD6ROA1lqGNHNMC3V3ZKt/exec";
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const form = e.target;
+  const d = new FormData(form);
+  const p = new URLSearchParams();
+
+  ["name","phone","city","interest","preferredTime","message"].forEach(k => {
+    p.set(k, d.get(k) || "");
+  });
+
+  p.set("source", "Website");
+
+  fetch(SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    body: p
+  });
+
+  alert("Thank you! Your enquiry has been submitted.");
+  form.reset();
+});
