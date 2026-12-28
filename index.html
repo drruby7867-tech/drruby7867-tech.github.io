@@ -272,5 +272,23 @@ document.getElementById("leadForm").addEventListener("submit",function(e){
  });
 });
 </script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBPkk6ozLhUZTejd9cIYWstQqGRmb7TF_M",
+    authDomain: "we-heal-academy.firebaseapp.com",
+    projectId: "we-heal-academy",
+    storageBucket: "we-heal-academy.firebasestorage.app",
+    messagingSenderId: "508521445670",
+    appId: "1:508521445670:web:72df20525b7df439cee9e7"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+
+  window.firebaseAuth = auth;
+</script>
 </body>
 </html>
